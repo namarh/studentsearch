@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>البحث عن اللجنة — مدرسة مكة المكرمة المتوسطة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header>
+    <div class="header-inner">
+      <img src="assets/moe-logo.svg" class="moe-logo" alt="شعار وزارة التعليم" />
+      <div class="header-text">
+        <div class="school-name">متوسطة مكة المكرمة</div>
+        <div class="school-dept">إدارة تعليم جدة</div>
+        <h1>نظام البحث عن اللجان</h1>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+
+      <div class="search-label">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        ابحث باسم الطالب
+      </div>
+
+      <div class="search-wrapper">
+        <div class="search-input-wrap">
+          <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="اكتب اسم الطالب..."
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="ابحث باسم الطالب"
+            aria-autocomplete="list"
+            aria-controls="dropdown"
+          />
+          <button id="clearBtn" class="clear-btn" aria-label="مسح البحث">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+          </button>
+        </div>
+
+        <div id="dropdown" role="listbox" aria-label="نتائج البحث"></div>
+      </div>
+
+      <div id="keyboardHint" class="keyboard-hint">
+        <span class="hint-key"><kbd>↑</kbd><kbd>↓</kbd> تنقل</span>
+        <span class="hint-key"><kbd>Enter</kbd> اختيار</span>
+        <span class="hint-key"><kbd>Esc</kbd> إغلاق</span>
+      </div>
+
+      <div id="result">
+        <div class="result-card">
+
+          <!-- Committee Hero -->
+          <div class="committee-hero">
+            <div class="committee-ring" aria-hidden="true"></div>
+            <span class="committee-eyebrow">اللجنة</span>
+            <div class="committee-number" id="resultCommittee"></div>
+          </div>
+
+          <!-- Student profile -->
+          <div class="student-profile">
+            <div class="result-avatar" id="resultAvatar"></div>
+            <div class="student-meta">
+              <div class="result-name" id="resultName"></div>
+              <div class="result-sub"  id="resultSub"></div>
+            </div>
+          </div>
+
+          <!-- Data strip -->
+          <div class="data-strip">
+            <div class="data-cell">
+              <span class="data-label">الصف الدراسي</span>
+              <span class="data-value" id="resultRoom"></span>
+            </div>
+            <div class="data-divider" aria-hidden="true"></div>
+            <div class="data-cell">
+              <span class="data-label">رقم الجلوس</span>
+              <span class="data-value mono" id="resultSeat"></span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    جميع الحقوق محفوظة &copy; 1447 &mdash; مدرسة مكة المكرمة المتوسطة
+  </footer>
+
+  <script src="utils/students.js"></script>
+  <script src="components/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 95" fill="none">
+  <!-- ═══ Left wing — Blue #3b7bc8 ═══ -->
+  <!-- Col 1 (outermost) -->
+  <circle cx="20"  cy="17"  r="9"   fill="#3b7bc8"/>
+  <circle cx="20"  cy="43"  r="9"   fill="#3b7bc8"/>
+  <circle cx="20"  cy="69"  r="9"   fill="#3b7bc8"/>
+  <!-- Col 2 -->
+  <circle cx="43"  cy="17"  r="8"   fill="#3b7bc8"/>
+  <circle cx="43"  cy="43"  r="8"   fill="#3b7bc8"/>
+  <circle cx="43"  cy="69"  r="8"   fill="#3b7bc8"/>
+  <!-- Col 3 -->
+  <circle cx="64"  cy="18"  r="6.5" fill="#3b7ec5"/>
+  <circle cx="64"  cy="43"  r="6.5" fill="#3b7ec5"/>
+  <circle cx="64"  cy="68"  r="6.5" fill="#3b7ec5"/>
+
+  <!-- ═══ Left transition — narrowing toward center ═══ -->
+  <circle cx="82"  cy="21"  r="5"   fill="#3a8cba"/>
+  <circle cx="82"  cy="43"  r="5"   fill="#3a8cba"/>
+  <circle cx="82"  cy="65"  r="5"   fill="#3a8cba"/>
+
+  <circle cx="97"  cy="25"  r="3.8" fill="#3a97b0"/>
+  <circle cx="97"  cy="43"  r="3.8" fill="#3a97b0"/>
+  <circle cx="97"  cy="61"  r="3.8" fill="#3a97b0"/>
+
+  <circle cx="110" cy="29"  r="2.8" fill="#3a9fa8"/>
+  <circle cx="110" cy="43"  r="2.8" fill="#3a9fa8"/>
+  <circle cx="110" cy="57"  r="2.8" fill="#3a9fa8"/>
+
+  <circle cx="121" cy="33"  r="2"   fill="#3aa5a2"/>
+  <circle cx="121" cy="43"  r="2"   fill="#3aa5a2"/>
+  <circle cx="121" cy="53"  r="2"   fill="#3aa5a2"/>
+
+  <circle cx="130" cy="37"  r="1.5" fill="#3aaa9c"/>
+  <circle cx="130" cy="43"  r="1.5" fill="#3aaa9c"/>
+  <circle cx="130" cy="49"  r="1.5" fill="#3aaa9c"/>
+
+  <!-- ═══ Center minimum ═══ -->
+  <circle cx="138" cy="40"  r="1.2" fill="#3daf97"/>
+  <circle cx="138" cy="43"  r="1.2" fill="#3daf97"/>
+  <circle cx="138" cy="46"  r="1.2" fill="#3daf97"/>
+
+  <!-- Center single dot + bottom drop -->
+  <circle cx="144" cy="43"  r="1"   fill="#3daf90"/>
+  <circle cx="144" cy="82"  r="1.2" fill="#3daf90"/>
+
+  <!-- ═══ Right transition — widening from center ═══ -->
+  <circle cx="150" cy="40"  r="1.2" fill="#3daf8e"/>
+  <circle cx="150" cy="43"  r="1.2" fill="#3daf8e"/>
+  <circle cx="150" cy="46"  r="1.2" fill="#3daf8e"/>
+
+  <circle cx="158" cy="37"  r="1.5" fill="#3daf87"/>
+  <circle cx="158" cy="43"  r="1.5" fill="#3daf87"/>
+  <circle cx="158" cy="49"  r="1.5" fill="#3daf87"/>
+
+  <circle cx="167" cy="33"  r="2"   fill="#3daf82"/>
+  <circle cx="167" cy="43"  r="2"   fill="#3daf82"/>
+  <circle cx="167" cy="53"  r="2"   fill="#3daf82"/>
+
+  <circle cx="178" cy="29"  r="2.8" fill="#3faf7e"/>
+  <circle cx="178" cy="43"  r="2.8" fill="#3faf7e"/>
+  <circle cx="178" cy="57"  r="2.8" fill="#3faf7e"/>
+
+  <circle cx="191" cy="25"  r="3.8" fill="#43af7a"/>
+  <circle cx="191" cy="43"  r="3.8" fill="#43af7a"/>
+  <circle cx="191" cy="61"  r="3.8" fill="#43af7a"/>
+
+  <circle cx="206" cy="21"  r="5"   fill="#47af77"/>
+  <circle cx="206" cy="43"  r="5"   fill="#47af77"/>
+  <circle cx="206" cy="65"  r="5"   fill="#47af77"/>
+
+  <!-- ═══ Right wing — Green #47af72 ═══ -->
+  <!-- Col 3 -->
+  <circle cx="224" cy="18"  r="6.5" fill="#47af74"/>
+  <circle cx="224" cy="43"  r="6.5" fill="#47af74"/>
+  <circle cx="224" cy="68"  r="6.5" fill="#47af74"/>
+  <!-- Col 2 -->
+  <circle cx="245" cy="17"  r="8"   fill="#47af72"/>
+  <circle cx="245" cy="43"  r="8"   fill="#47af72"/>
+  <circle cx="245" cy="69"  r="8"   fill="#47af72"/>
+  <!-- Col 1 (outermost) -->
+  <circle cx="268" cy="17"  r="9"   fill="#47af72"/>
+  <circle cx="268" cy="43"  r="9"   fill="#47af72"/>
+  <circle cx="268" cy="69"  r="9"   fill="#47af72"/>
+</svg>
